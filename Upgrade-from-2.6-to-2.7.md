@@ -1,0 +1,10 @@
+- In **config/app.php**:
+  - remove ```TypiCMS\TranslatableBootForms\TranslatableBootFormsServiceProvider::class,```;
+  - add ```AdamWathan\BootForms\BootFormsServiceProvider::class,``` to the providers list;
+  - add ```Propaganistas\LaravelTranslatableBootForms\TranslatableBootFormsServiceProvider::class,``` to the providers list;
+  - add ```'TranslatableBootForm' => Propaganistas\LaravelTranslatableBootForms\Facades\TranslatableBootForm::class,``` to the aliases list.
+- Run ```composer require propaganistas/laravel-translatable-bootforms```.
+- Run ```composer remove typicms/translatablebootforms```.
+- In composer.json, change version of all typicms modules from ~2.6.0 to ~2.7.0.
+- Run ```composer update```.
+- Remove **resources/vendor/*/admin** directories, republish them if needed.
