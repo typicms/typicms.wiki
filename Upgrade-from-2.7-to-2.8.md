@@ -1,5 +1,3 @@
-# Upgrade fr 2.7 to 2.8
-
 ## composer.json
 
 - Change every typicms packages from 2.7 to ~2.8.0
